@@ -2,6 +2,9 @@
 
 A modular Python command-line application for tracking daily expenses, setting category budgets, viewing visual progress bars, and exporting reports to CSV using only the Python standard library.
 
+## Live link
+https://saipraneeth63.github.io/expense-budget-cli/
+
 ## Key Features
 - **Expense Tracking:** Log transactions with date, category, description, and amount.
 - **Category Budgets & Alerts:** Define spending caps per category and get immediate alerts when limits are exceeded.
